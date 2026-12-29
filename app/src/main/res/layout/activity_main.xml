@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#090D09"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/glowTop"
+        android:layout_width="634dp"
+        android:layout_height="513dp"
+        android:alpha="0.28"
+        android:scaleType="fitXY"
+        android:translationX="290dp"
+        android:translationY="-250dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_green_ellipse" />
+
+    <ImageView
+        android:id="@+id/glowBottom"
+        android:layout_width="863dp"
+        android:layout_height="562dp"
+        android:alpha="0.23"
+        android:scaleType="fitXY"
+        android:translationX="-355dp"
+        android:translationY="275dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/img_blue_ellipse" />
+
+    <ImageView
+        android:id="@+id/iconAi"
+        android:layout_width="131dp"
+        android:layout_height="131dp"
+        android:layout_marginTop="248dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/orb" />
+
+    <TextView
+        android:id="@+id/legalNotice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="396dp"
+        android:text="Respostas geradas por Inteligência Artificial. Elas podem apresentar informações imprecisas ou desatualizadas."
+        android:textAlignment="center"
+        android:textColor="#7C817B"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="198dp"
+        android:layout_height="82dp"
+        android:layout_marginTop="276dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.76"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/logo" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
